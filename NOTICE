@@ -1,0 +1,23 @@
+记忆共生开源版
+Copyright 2026 Memory Symbiosis Open Source
+
+版权归本开源项目。NOTICE 与 LICENSE 不写个人姓名。
+
+本仓库的源代码和说明按 Apache License 2.0 提供。
+许可文本见仓库根目录的 LICENSE。中文说明见 docs/开源许可证.md。
+
+由这份源代码编出的安装包适用同一许可证。
+不带 test 的 `memory-symbiosis-0.2.1.apk` 在公开发行清单里。
+带 test 的安装包由同一份源代码编出，同样适用 Apache License 2.0。它不在公开发行清单里，日常安装请使用正式包。
+
+不由这份许可证把权利交出去的材料：
+
+- 用户自己的聊天、图片和导出的备份
+- 正式签名密钥与口令文件
+- EVE 应用本身，以及任何闭源聊天软件
+
+第三方依赖：
+
+- 正式包在打包时链入 Kotlin 标准库。Kotlin 标准库使用 Apache License 2.0，与本项目许可证相同。本仓库没有附带它的源代码。
+- Python 程序只使用 Python 标准库，没有额外的第三方包。
+- Android 构建工具只在编译时使用，不作为源代码随仓库分发。手机上的系统库由系统提供。
