@@ -5,7 +5,7 @@ import android.database.sqlite.SQLiteDatabase
 /** EVE 的冷快照和 OpenIM 聊天表。其他软件不要走这个实现。 */
 object EveSource : ChatSource {
     const val packageName = "com.tyrell.eve"
-    val supportedVersions = mapOf(1655 to "1.6.2", 1704 to "1.7.1", 1737 to "1.7.2")
+    val supportedVersions = mapOf(1655 to "1.6.2", 1704 to "1.7.1", 1737 to "1.7.2", 1780 to "1.8.0")
     override val appId = "eve"
     override val displayName = "EVE"
     override val scriptAsset = "capture_cold.sh"

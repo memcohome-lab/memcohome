@@ -20,6 +20,7 @@ SUPPORTED_EVE = {
     (1655, "1.6.2"),
     (1704, "1.7.1"),
     (1737, "1.7.2"),
+    (1780, "1.8.0"),
 }
 PACKAGE_NAME = "com.tyrell.eve"
 FORMAT_SIGNATURE = "eve-openim-chat-logs-v1"

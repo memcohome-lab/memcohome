@@ -11,7 +11,7 @@ dump=$(dumpsys package "$pkg") || stop PACKAGE_UNVERIFIED
 code=$(printf '%s\n' "$dump" | sed -n 's/^[[:space:]]*versionCode=\([0-9][0-9]*\).*/\1/p')
 name=$(printf '%s\n' "$dump" | sed -n 's/^[[:space:]]*versionName=\([^[:space:]]*\).*/\1/p')
 case "$code:$name" in
-  1655:1.6.2|1704:1.7.1|1737:1.7.2) ;;
+  1655:1.6.2|1704:1.7.1|1737:1.7.2|1780:1.8.0) ;;
   *) stop SOURCE_APP_CHANGED ;;
 esac
 names=$(ps -A -o NAME) || stop PROCESS_STATE_UNKNOWN

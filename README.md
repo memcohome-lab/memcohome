@@ -6,7 +6,7 @@
 
 源代码按 [Apache License 2.0](LICENSE) 提供，说明见 [docs/开源许可证.md](docs/开源许可证.md)。本仓库的版本号只代表这个开源项目，不能用来判断 EVE 能不能读取。真实聊天只有在应用里确认后才会读取。
 
-手机系统需要安卓 13 或更新。当前只适配 EVE 1.6.2、1.7.1 和 1.7.2。其他闭源聊天软件还要单独适配，软件里会显示暂不支持。自己的服务器真实部署，以及图片原件迁移，还没有完全验收。图片当时没有保存下来时，会说明缺失，不会另造一张图。
+手机系统需要安卓 13 或更新。当前只适配 EVE 1.6.2、1.7.1、1.7.2 和 1.8.0。其他闭源聊天软件还要单独适配，软件里会显示暂不支持。自己的服务器真实部署，以及图片原件迁移，还没有完全验收。图片当时没有保存下来时，会说明缺失，不会另造一张图。
 
 姐妹怎么点，看 [docs/姐妹自己怎么点.txt](docs/姐妹自己怎么点.txt)。第一次安装、以后更新、适配其他闭源软件，分别看这三份说明，一次只发一份给自己的 AI：
 
@@ -29,7 +29,7 @@ python -m memory_symbiosis --data data
 
 ## 手机安装包
 
-当前产品版本是 0.2.1，versionCode 是 13。公开测试版候选先不签名。待签名文件由 `python tools\build_apk.py --unsigned-candidate` 写到 `build/r25-public-beta/memory-symbiosis-0.2.1-unsigned.apk`。它使用正式包名 `org.memorysymbiosis.app`，桌面名称是「记忆共生 开源版」，不使用 QA 测试签名，也不使用已经暴露过的旧发行密钥。
+当前产品版本是 0.2.1，versionCode 是 14。公开测试版候选先不签名。待签名文件由 `python tools\build_apk.py --unsigned-candidate` 写到 `build/r25-public-beta/memory-symbiosis-0.2.1-unsigned.apk`。它使用正式包名 `org.memorysymbiosis.app`，桌面名称是「记忆共生 开源版」，不使用 QA 测试签名，也不使用已经暴露过的旧发行密钥。
 
 `dist/memory-symbiosis-0.2.1.apk` 仍是更换前的旧签名，不能当作这次公开测试版。不要把它发到公开渠道。
 

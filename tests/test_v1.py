@@ -471,6 +471,7 @@ class ColdScriptContractTest(unittest.TestCase):
         self.assertIsNone(__import__("re").search(r"(?<!\d)\d{10,}(?!\d)", script))
         self.assertIsNone(__import__("re").search(r"\d+\.\d+\.\d+\.\d+", script))
         self.assertIn("1655:1.6.2", script)
+        self.assertIn("1780:1.8.0", script)
         self.assertIn("536870912", script)
 
 
@@ -1091,7 +1092,7 @@ class ReviewFixTest(unittest.TestCase):
         finally:
             shutil.rmtree(outside, ignore_errors=True)
         manifest = Path("android/AndroidManifest.xml").read_text(encoding="utf-8")
-        self.assertIn('android:versionCode="13"', manifest)
+        self.assertIn('android:versionCode="14"', manifest)
         self.assertIn('android:versionName="0.2.1"', manifest)
         self.assertIn('android:allowBackup="false"', manifest)
         self.assertIn('android:dataExtractionRules="@xml/data_extraction_rules"', manifest)
